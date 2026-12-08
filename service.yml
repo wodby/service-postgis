@@ -3,14 +3,21 @@ type: db
 from: postgres
 guidance: GUIDANCE.md
 fromVersionConstraint: "^1.0.0"
-fromVersion: "1.4.4"
+fromVersion: "1.5.0"
 title: PostgreSQL (PostGIS)
 
 options:
+- version: '19'
+  tag: 19-postgis-r8
+  digest: sha256:f2cbbf7da635826d718c3d9b88be8ec33325c95777398e540c5f81b54ceb0132
+  eol: '2031-11-19T00:00:00+00:00'
 - version: '18'
-  tag: 18-postgis-r1
+  tag: 18-postgis-r8
+  digest: sha256:034643b10de73245baf25cae2418b8edb1cfc387fb23d8663ee2e7c2553ffffd
+  eol: '2030-11-14T00:00:00+00:00'
 - version: '17'
-  tag: 17-postgis-r1
+  tag: 17-postgis-r8
+  digest: sha256:73071ddac92bea6e9d3e9ea16428196ec845d35dee376b56fd550dab513eceef
   eol: '2029-11-08T00:00:00+00:00'
 labels:
 - postgis
